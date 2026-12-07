@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Greeshma Gowdaa</h1>
 <h3 align="center">BCA graduate from Bengaluru who loves Python, full stack development and AWS cloud</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=greeshmagowad4&label=Profile%20views&color=0e75b6&style=flat" alt="greeshmagowad4" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=greeshmagowda47&label=Profile%20views&color=0e75b6&style=flat" alt="greeshmagowda47" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=greeshmagowad4" alt="greeshmagowad4" /></a> </p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=greeshmagowda47" alt="greeshmagowda47" /></a> </p>
 
 - 🔭 I’m currently working on [indiaval](https://github.com/greeshmagowda47/indiaval)
 
@@ -30,3 +30,4 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=greeshmagowda47&show_icons=true&locale=en" alt="greeshmagowda47" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=greeshmagowda474&" alt="greeshmagowda47" /></p>
+
