@@ -49,8 +49,7 @@
 
 <h3 align="left">My GitHub stats:</h3>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=greeshmagowda47&show_icons=true&locale=en" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=greeshmagowda47&layout=compact&locale=en" alt="Top languages" />
+  <img src="https://streak-stats.demolab.com/?user=greeshmagowda47" alt="GitHub streak" />
 </p>
 
 <p align="center">
