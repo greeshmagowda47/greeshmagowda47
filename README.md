@@ -5,10 +5,6 @@
   <img src="https://komarev.com/ghpvc/?username=greeshmagowda47&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=greeshmagowda47" alt="GitHub trophies" /></a>
-</p>
-
 - 🔭 I’m currently working on [indiaval](https://github.com/greeshmagowda47/indiaval), an open source Python library of Indian data validators (PAN, GSTIN, IFSC, Aadhaar, PIN code, mobile, vehicle number), now on [PyPI](https://pypi.org/project/indiaval). I’m also building a boto3 CLI that finds unused AWS resources, and my portfolio website.
 
 - 👯 I’m looking to collaborate on open source Python projects and on projects that solve everyday problems (roads, environment, college, business and more)
@@ -51,8 +47,3 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=greeshmagowda47" alt="GitHub streak" />
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=greeshmagowda47" alt="GitHub streak" />
-</p>
-
