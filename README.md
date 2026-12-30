@@ -7,10 +7,10 @@
 
 - 🔭 I’m currently working on [indiaval](https://github.com/greeshmagowda47/indiaval), an open source Python library of Indian data validators (PAN, GSTIN, IFSC, Aadhaar, PIN code, mobile, vehicle number), now on [PyPI](https://pypi.org/project/indiaval). I’m also building a boto3 CLI that finds unused AWS resources, and my portfolio website.
 
-### 🐦 Twitter Clone
-Full stack Twitter-style app with authentication, tweets, profiles, follow system, feed and likes.
-**Tech:** Python, Flask, SQLite, AWS EC2, gunicorn, nginx
-[Live demo](http://3.106.229.117) · [Source code](https://github.com/greeshmagowda47/twitter-clone)
+ - 🐦 Twitter Clone
+    Full stack Twitter-style app with authentication, tweets, profiles, follow system, feed and likes.
+    **Tech:** Python, Flask, SQLite, AWS EC2, gunicorn, nginx
+    [Live demo](http://3.106.229.117) · [Source code](https://github.com/greeshmagowda47/twitter-clone)
 
 - 👯 I’m looking to collaborate on open source Python projects and on projects that solve everyday problems (roads, environment, college, business and more)
 
